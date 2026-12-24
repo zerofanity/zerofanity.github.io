@@ -1,0 +1,5 @@
+Browser icons in this directory are from the browser-logos project:
+https://github.com/alrra/browser-logos
+
+Copyright (c) Cătălin Mariş
+Licensed under the MIT License (see that repository's LICENSE.txt).
